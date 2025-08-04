@@ -1,0 +1,25 @@
+FastAPI and Server
+fastapi
+uvicorn[standard]
+gunicorn
+
+HTTP Clients
+httpx
+aiohttp
+
+Environment & Config
+python-dotenv
+pydantic
+
+PDF Processing
+pdfplumber
+
+AI & Machine Learning
+pinecone-client
+langchain
+langchain-text-splitters
+groq
+
+Embedding Model and its dependency
+sentence-transformers
+torch --extra-index-url https://download.pytorch.org/whl/cpu
